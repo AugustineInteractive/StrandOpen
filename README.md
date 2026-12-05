@@ -194,5 +194,15 @@ downloaded from its publisher at setup and stays under its own licence.
 
 ## Licence
 
-Strand Open's own code is MIT licensed (LICENSE). Bundled tools keep their
-own licences, listed in `runtime/LICENSES`.
+Copyright 2026 WyldVeil (https://github.com/WyldVeil/StrandOpen).
+
+Strand Open's own code is free for **non-commercial** use under the
+[PolyForm Noncommercial License 1.0.0](LICENSE): personal use, study, hobby
+projects, education, charities and other non-commercial organisations may
+use, change and share it, keeping the licence and the copyright notice above
+with every copy. **Any commercial use** - including selling or republishing it,
+or building it into a commercial product - **needs the copyright holder's
+permission**: ask through the GitHub page. The source code is public, but this
+is a non-commercial licence, not an open-source one.
+
+Bundled tools keep their own licences, listed in `runtime/LICENSES`.
