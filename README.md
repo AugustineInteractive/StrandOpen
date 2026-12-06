@@ -194,7 +194,7 @@ downloaded from its publisher at setup and stays under its own licence.
 
 ## Licence
 
-Copyright 2026 WyldVeil (https://github.com/WyldVeil/StrandOpen).
+Copyright 2026 Augustine Interactive (https://github.com/AugustineInteractive/StrandOpen).
 
 Strand Open's own code is free for **non-commercial** use under the
 [PolyForm Noncommercial License 1.0.0](LICENSE): personal use, study, hobby
